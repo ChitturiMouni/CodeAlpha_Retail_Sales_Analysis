@@ -1,0 +1,31 @@
+Review,Date,Rating,Source,Cleaned_Review,Sentiment,Emotion,Sentiment_Score
+The product is excellent and the delivery was fast.,2026-01-03,5,Amazon,the product is excellent and the delivery was fast,Positive,joy,2
+I love the easy setup and helpful customer support.,2026-01-08,5,Social Media,i love the easy setup and helpful customer support,Positive,trust,3
+The product is bad and difficult to use.,2026-01-12,2,Amazon,the product is bad and difficult to use,Negative,Neutral,-2
+Very disappointed by the slow shipping and poor quality.,2026-01-18,1,Social Media,very disappointed by the slow shipping and poor quality,Negative,sadness,-3
+The service is reliable and I recommend it.,2026-01-25,5,News,the service is reliable and i recommend it,Positive,trust,2
+My order arrived on time with no problem.,2026-02-02,4,Amazon,my order arrived on time with no problem,Negative,fear,-1
+The battery is terrible and stopped working.,2026-02-07,1,Social Media,the battery is terrible and stopped working,Negative,anger,-1
+It is a great product at a good price.,2026-02-11,5,Amazon,it is a great product at a good price,Positive,joy,2
+I am happy with the amazing support team.,2026-02-16,5,News,i am happy with the amazing support team,Positive,joy,2
+The instructions are confusing and the setup is difficult.,2026-02-21,2,Social Media,the instructions are confusing and the setup is difficult,Negative,Neutral,-1
+This was my best purchase this month.,2026-02-27,5,Amazon,this was my best purchase this month,Positive,Neutral,1
+I am angry because the item is broken.,2026-03-02,1,Social Media,i am angry because the item is broken,Negative,anger,-1
+The refund process was slow and frustrating.,2026-03-09,1,News,the refund process was slow and frustrating,Negative,Neutral,-2
+A reliable product that is easy to enjoy.,2026-03-14,4,Amazon,a reliable product that is easy to enjoy,Positive,trust,3
+It works but the packaging was poor.,2026-03-18,3,Amazon,it works but the packaging was poor,Negative,sadness,-1
+The update introduced a problem and broke the app.,2026-03-23,2,Social Media,the update introduced a problem and broke the app,Negative,fear,-1
+Customer support is helpful and trustworthy.,2026-03-28,5,News,customer support is helpful and trustworthy,Positive,trust,1
+The price is expensive and the value is not good.,2026-04-03,2,Amazon,the price is expensive and the value is not good,Neutral,Neutral,0
+I am worried about the delay in delivery.,2026-04-08,2,News,i am worried about the delay in delivery,Negative,fear,-1
+The experience was perfect from start to finish.,2026-04-12,5,Amazon,the experience was perfect from start to finish,Positive,Neutral,1
+Neutral packaging and an ordinary item.,2026-04-16,3,Social Media,neutral packaging and an ordinary item,Neutral,Neutral,0
+The store was good but the wait was slow.,2026-04-21,3,News,the store was good but the wait was slow,Neutral,Neutral,0
+Awful quality and the worst customer service.,2026-04-25,1,Amazon,awful quality and the worst customer service,Negative,anger,-2
+I recommend this to anyone looking for a reliable option.,2026-04-29,5,Social Media,i recommend this to anyone looking for a reliable option,Positive,trust,2
+Delivery was late and the product was broken.,2026-05-04,1,News,delivery was late and the product was broken,Negative,sadness,-1
+I am satisfied with the fast response.,2026-05-10,5,Amazon,i am satisfied with the fast response,Positive,Neutral,2
+There is nothing particularly great or terrible.,2026-05-14,3,Social Media,there is nothing particularly great or terrible,Neutral,joy,0
+A happy experience with a helpful team.,2026-05-18,5,News,a happy experience with a helpful team,Positive,joy,2
+The item arrived but had a minor problem.,2026-05-22,3,Amazon,the item arrived but had a minor problem,Negative,fear,-1
+I hate the complicated setup and poor instructions.,2026-05-29,1,Social Media,i hate the complicated setup and poor instructions,Negative,anger,-2
